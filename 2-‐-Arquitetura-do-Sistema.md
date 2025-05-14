@@ -1,5 +1,3 @@
-# 2 - Arquitetura do Sistema
-
 ![DiagramaArqSis drawio](https://github.com/user-attachments/assets/44a57d06-a083-4514-9ff8-2d18221f1db7)
 
 O ByteBox segue a arquitetura de MicroServiços. 
