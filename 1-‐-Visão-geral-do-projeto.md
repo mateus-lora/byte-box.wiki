@@ -1,4 +1,4 @@
-# 1. Visão Geral do Projeto
+
 ## Resumo do Projeto:
 O Byte Box é um aplicativo de e-commerce voltado para a venda de livros físicos organizados em boxes mensais. A proposta é oferecer aos leitores uma experiência prática e personalizada, conectando-os com novas obras por meio de uma curadoria temática que varia a cada mês.
 
