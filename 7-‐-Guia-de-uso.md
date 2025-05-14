@@ -3,24 +3,24 @@ Guia de uso
 1.**criação de conta**
  > Na tela inicial o usuário terá opção de login ou cadastro
    > Realizando o login será redireccionado a tela principal 
-     * E-MAIL
-     * SENHA
+      E-MAIL
+      SENHA
    > toque em criar conta 
     > cadastrará os dados apos isso será redireccionado para a tela de login 
-     * E-MAIL
-     * CONFIRMAÇÃO DE E-MAIL
-     * SENHA
-     * CONFIRMAÇÃO DE SENHA
-     * TELEFONE
-     * ENDEREÇO
+      E-MAIL
+      CONFIRMAÇÃO DE E-MAIL
+      SENHA
+      CONFIRMAÇÃO DE SENHA      
+      TELEFONE
+      ENDEREÇO
 
 2.**tela inicial**
  >Na tela inicial o usuário poderá clicar nas seguintes opções
-  * produto
-  * notificação
-  * perfil
-  * carrinho
-  * notificação
+   * produto
+   * notificação
+   * perfil
+   * carrinho
+   * notificação
 
 3.**Produto**
  > Após clicar no produto desejado o usuário irá para a tela de perfil produto
