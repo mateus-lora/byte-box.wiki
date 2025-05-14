@@ -1,8 +1,19 @@
-![DiagramaArqSis drawio](https://github.com/user-attachments/assets/44a57d06-a083-4514-9ff8-2d18221f1db7)
 
-O ByteBox segue a arquitetura de MicroServiços. 
- - **FrontEnd:** A interface do sistema, o UX / UI da aplicação, é feita em React Native.
- - **API Gateway:** Faz o intermédio entre o frontend e o backend. O cliente através do frontend (UI) faz uma chamada par
+## Diagrama:
+
+![ArquiteturaMicroService drawio](https://github.com/user-attachments/assets/a614c7bb-ea2f-415b-afcd-f64765e0698d)
+
+### FrontEnd
+A interface onde o usuario consegue fazer chamadas para a API Gateway, é construido usando **React Native**.
+
+### API Gateway
+API Gateway distribui as chamadas para os microserviços correspondentes.
+
+### BackEnd
+É usado a arquitetura de **microserviços** em padrão **MVC** (Model, View, Controller) para o backend, feito usando **java** e **spring boot**. 
+
+### Banco de Dados
+Onde é armazenado os dados do sistema, em postgreSQL.
 
 
 
